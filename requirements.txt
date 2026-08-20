@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.9
+joblib>=1.4
+jupyter>=1.0
+
+# Optional BERT dependencies
+torch>=2.4
+transformers>=4.44
+datasets>=2.20
+accelerate>=0.33
