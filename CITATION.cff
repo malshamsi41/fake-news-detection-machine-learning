@@ -6,6 +6,6 @@ authors:
   - family-names: "Alshamsi"
     given-names: "Mohammed Ali"
 version: 1.0.0
-date-released: 2026-08-02
+date-released: 2026-08-20
 license: MIT
-repository-code: "https://github.com/YOUR-USERNAME/fake-news-detection-nlp"
+repository-code: "https://github.com/malshamsi41/fake-news-detection-machine-learning"
