@@ -77,11 +77,11 @@ src/
 
 ## Author
 
-Naifa Alshamsi
+Mohammed Alshamsi
 
-Master of Public Health
+Master of Artificial Intelligence and Data Science 
 
-United Arab Emirates University
+Emairates Aviation University
 
 ---
 
